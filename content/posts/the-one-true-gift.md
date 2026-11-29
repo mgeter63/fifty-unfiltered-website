@@ -1,0 +1,95 @@
+---
+title: "The One True Gift"
+seoTitle: "The One True Gift | Fifty and Unfiltered"
+slug: "the-one-true-gift"
+date: 2026-12-01
+category: "Family"
+excerpt: "My mom's last Christmas taught me that love doesn't always come wrapped. The table after dinner, a mall food court, and why I became the happy Grinch."
+metaDescription: "My mom's last Christmas taught me that love doesn't always come in a box. A story of family, faith, loss, and why I celebrate as the happy Grinch."
+readTime: "5 min read"
+coverImage: "/images/the-one-true-gift-cover.jpg"
+coverAlt: "Mary in red Christmas pajamas and red glasses, laughing as she holds up a wrapped gift in front of her Christmas tree."
+draft: true
+---
+
+Christmas in our house started with Christ. We went to sunrise service on Christmas Day, and if we didn't make it to church, we still gave praise before anything else. That came first. Everything else came after.
+
+I was the early riser. I'd be up at 4 or 5 in the morning, running in to see what Santa left. Then I'd go wake everybody else up. I couldn't wait, and I didn't want anybody else to wait either.
+
+My mom was my rock.
+
+## The Table After Dinner
+
+My mom made sure each of us had six or seven gifts under that tree.
+
+But the part I hold onto most came later. After Christmas dinner, after the gifts were opened, and before everybody drifted off, my mom would sit down at the table and talk. She'd tell us how things were when she was growing up and compare it to what we were living. We sat there and listened.
+
+That was the most important thing she gave us. Her stories, and the traditions that came with them.
+
+I miss that. I miss the whole family sitting together, passing traditions down. Now it feels like Christmas has turned into what you got and what you're going to give me. We've lost the table.
+
+## The Year Everything Changed
+
+My mom had cancer.
+
+That last Christmas, she couldn't buy gifts for us the way she always had. So we played Santa for ourselves. Mostly me and my sister.
+
+We took turns. My mom gave us the money, and we went to the mall. She sat in the food court because she couldn't move and couldn't breathe well. One of us went to buy our own gift while the other stayed with her.
+
+We told the sales rep our mom was ill and that she wanted to see the gift. The staff walked down to the food court with us so she could. They knew her. She shopped there every year. They were surprised to see us buying our own gifts.
+
+## Christmas Morning on the Sofa
+
+We wrapped our gifts and put them under the tree ourselves.
+
+Christmas morning, nobody was up at 4 or 5. It was more like 7 or 8, because my mom was so tired. There weren't six or seven gifts each. There were maybe two, and we already knew what they were. Nobody got the joy of ripping the paper off.
+
+My mom slept on the sofa.
+
+That's when we realized how special and how dear she was. It wasn't the gift. It was watching her sit there on that sofa and fall asleep, because she didn't have the energy for us.
+
+She passed that January, not long after Christmas.
+
+## How I Do Christmas Now
+
+Every Christmas since, I've held on to my mom forever and for dear life.
+
+I'm the happy Grinch. Not the mean one. The Grinch is my favorite character. I throw huge parties. I give my kids an enormous amount of gifts and an enormous amount of love.
+
+For a long time, my kids didn't understand why. They didn't know that what I was giving them was what my mom gave me.
+
+I'm living life much better now. I treasure my mom, what she gave me, and how she gave it to me. So now I try my best to enjoy life.
+
+<figure style="margin:2rem 0;">
+<img src="/images/the-one-true-gift-sofa.jpg" alt="Mary in red Christmas pajamas and red glasses, sitting on the sofa on Christmas morning and holding up a gift." loading="lazy" style="display:block;width:100%;max-width:420px;margin:0 auto;border-radius:18px;" />
+</figure>
+
+## Grinch with Friends
+
+The Grinch started out mean. Then he found a heart. That's why he's my favorite.
+
+It's my true belief that no woman should be left alone or feel unloved. So I started Grinch with Friends.
+
+I hosted the Grinch party.
+
+With Grinch with Friends, we would get together. Sometimes we exchanged gifts, and sometimes we didn't. It was a time for us to focus on ourselves, not on our children. We played games, and there were prizes.
+
+We had an art board with self images to pick from. It was like a canvas of women, and I called them my alter ego. We painted those images, and everybody got to take theirs home.
+
+Then we listened to each other talk about Christmas and what we remember about it. We ended on a happy note, and that was the Grinch party.
+
+<figure style="margin:2rem 0;">
+<img src="/images/the-one-true-gift-grinch.jpg" alt="A staircase wrapped in garland and red bows, with the Grinch waving from the top of the stairs and a Grinch tree at the bottom." loading="lazy" style="display:block;width:100%;max-width:480px;margin:0 auto;border-radius:18px;" />
+</figure>
+
+## Love Doesn't Just Come in Gifts
+
+Love comes in what a person is trying to do for you, and in how they're trying to make you feel. Somebody in your life may be giving you everything they have this Christmas, and it may not come wrapped.
+
+If you still have your mom, sit with her this year. Ask her how Christmas was when she was growing up. Let her talk.
+
+That last Christmas, my mom sat in a mall food court when she could barely breathe, so we could still have our gifts. That was love.
+
+My mom's love was the one true gift.
+
+Now I pass it on every Christmas as the happy Grinch.
