@@ -30,13 +30,7 @@ I miss that. I miss the whole family sitting together, passing traditions down. 
 
 ## The Year Everything Changed
 
-My mom had cancer.
-
-That last Christmas, she couldn't buy gifts for us the way she always had. So we played Santa for ourselves. Mostly me and my sister.
-
-We took turns. My mom gave us the money, and we went to the mall. She sat in the food court because she couldn't move and couldn't breathe well. One of us went to buy our own gift while the other stayed with her.
-
-We told the sales rep our mom was ill and that she wanted to see the gift. The staff walked down to the food court with us so she could. They knew her. She shopped there every year. They were surprised to see us buying our own gifts.
+Then came the Christmas that changed everything. My mom had beaten ovarian cancer once and had been in remission, but the cancer came back, and this time it spread to her liver. She was in a lot of pain, and that year she couldn't shop for us the way she always had. So my sister and I played Santa for ourselves. Mom gave us the money, and we all went to the mall where she had shopped every Christmas. She couldn't walk far, so she sat in the food court while we took turns, one of us staying with her while the other went to pick out our own gift. When we told the sales staff our mom was sick and wanted to see what we'd chosen, they walked down to the food court with us so she could. They knew her well, and they were surprised to see us buying our own gifts. But it was never about the gift. My mom knew she was dying, and she wanted to be a part of her last Christmas.
 
 ## Christmas Morning on the Sofa
 
