@@ -36,15 +36,9 @@ Then came the Christmas that changed everything. My mom had beaten ovarian cance
 
 On Christmas morning, nobody was up at four or five. I wasn't running through the house screaming, wake up, wake up, wake up. It was complete silence. We didn't start our Christmas until seven or eight, because Mom was so tired. We opened the gifts we had wrapped ourselves. There were only two each, because she was worn down from the cancer treatments. What I missed most was her voice. Every other Christmas, she talked while we opened our gifts and told us how things were when she was growing up. That morning she didn't have the strength. She sat on the sofa and fell asleep, and the stories and traditions she always passed down didn't get passed down that year. Watching her there, we realized how special and how dear she was. It was never about the gift. It was her. She passed that January, not long after Christmas.
 
-## How I Do Christmas Now
+## The Tradition Lives On Within Me
 
-Every Christmas since, I've held on to my mom forever and for dear life.
-
-I'm the happy Grinch. Not the mean one. The Grinch is my favorite character. I throw huge parties. I give my kids an enormous amount of gifts and an enormous amount of love.
-
-For a long time, my kids didn't understand why. They didn't know that what I was giving them was what my mom gave me.
-
-I'm living life much better now. I treasure my mom, what she gave me, and how she gave it to me. So now I try my best to enjoy life.
+Every Christmas since, I've held on to my mom forever and for dear life. When my children were growing up, I gave them what my mom gave me. There were gifts, but there was so much more. I talked to them and shared my life with them. We cooked together, and I made their favorite foods. For a long time, my kids didn't understand why. They didn't know that what I was giving them was what my mom gave me. Now my children are all grown and gone, so I pass those same things on to my grandchildren. The tradition that was broken on my mom's last Christmas didn't end there. The tradition continues.
 
 <figure style="margin:2rem 0;">
 <img src="/images/the-one-true-gift-sofa.jpg" alt="Mary in red Christmas pajamas and red glasses, sitting on the sofa on Christmas morning and holding up a gift." loading="lazy" style="display:block;width:100%;max-width:420px;margin:0 auto;border-radius:18px;" />
@@ -52,17 +46,7 @@ I'm living life much better now. I treasure my mom, what she gave me, and how sh
 
 ## Grinch with Friends
 
-The Grinch started out mean. Then he found a heart. That's why he's my favorite.
-
-It's my true belief that no woman should be left alone or feel unloved. So I started Grinch with Friends.
-
-I hosted the Grinch party.
-
-With Grinch with Friends, we would get together. Sometimes we exchanged gifts, and sometimes we didn't. It was a time for us to focus on ourselves, not on our children. We played games, and there were prizes.
-
-We had an art board with self images to pick from. It was like a canvas of women, and I called them my alter ego. We painted those images, and everybody got to take theirs home.
-
-Then we listened to each other talk about Christmas and what we remember about it. We ended on a happy note, and that was the Grinch party.
+Now that my children are grown and gone, I share my love with my friends. I'm the happy Grinch, not the mean one. The Grinch is my favorite character, because he started out mean and then he found a heart. It's my true belief that no woman should be left alone or feel unloved, so I started Grinch with Friends and hosted the Grinch party. We would get together, and sometimes we exchanged gifts and sometimes we didn't. It was a time for us to focus on ourselves, not on our children. We played games, and there were prizes. We had an art board with self images to pick from, like a canvas of women, and I called them my alter egos. We painted those images, and everybody got to take theirs home. Then we listened to each other talk about Christmas and what we remember about it. We ended on a happy note, and that was the Grinch party.
 
 <figure style="margin:2rem 0;">
 <img src="/images/the-one-true-gift-grinch.jpg" alt="A staircase wrapped in garland and red bows, with the Grinch waving from the top of the stairs and a Grinch tree at the bottom." loading="lazy" style="display:block;width:100%;max-width:480px;margin:0 auto;border-radius:18px;" />
