@@ -18,15 +18,15 @@ I was the early riser. I'd be up at 4 or 5 in the morning, running in to see wha
 
 My mom was my rock.
 
-## The Table After Dinner
+## Holding On to What Is Important
 
 My mom made sure each of us had six or seven gifts under that tree.
 
-But the part I hold onto most came later. After Christmas dinner, after the gifts were opened, and before everybody drifted off, my mom would sit down at the table and talk. She'd tell us how things were when she was growing up and compare it to what we were living. We sat there and listened.
+But the part I hold onto most was something else. While we sat around watching everybody open their gifts, my mom would start talking. She'd tell us how things were when she was growing up and compare it to what we were living. We sat there and listened.
 
 That was the most important thing she gave us. Her stories, and the traditions that came with them.
 
-I miss that. I miss the whole family sitting together, passing traditions down. Now it feels like Christmas has turned into what you got and what you're going to give me. We've lost the table.
+I miss that. I miss the whole family sitting together, passing traditions down. Now it feels like Christmas has turned into what you got and what you're going to give me. We've lost that time together.
 
 ## The Year Everything Changed
 
