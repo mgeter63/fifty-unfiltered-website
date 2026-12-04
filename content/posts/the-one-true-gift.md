@@ -48,8 +48,15 @@ Every Christmas since, I've held on to my mom forever and for dear life. When my
 
 Now that my children are grown and gone, I share my love with my friends. I'm the happy Grinch, not the mean one. The Grinch is my favorite character, because he started out mean and then he found a heart. It's my true belief that no woman should be left alone or feel unloved, so I started Grinch with Friends and hosted the Grinch party. We would get together, and sometimes we exchanged gifts and sometimes we didn't. It was a time for us to focus on ourselves, not on our children. We played games, and there were prizes. We had an art board with self images to pick from, like a canvas of women, and I called them my alter egos. We painted those images, and everybody got to take theirs home. Then we listened to each other talk about Christmas and what we remember about it. We ended on a happy note, and that was the Grinch party.
 
-<figure style="margin:2rem 0;">
-<img src="/images/the-one-true-gift-grinch.jpg" alt="A staircase wrapped in garland and red bows, with the Grinch waving from the top of the stairs and a Grinch tree at the bottom." loading="lazy" style="display:block;width:100%;max-width:480px;margin:0 auto;border-radius:18px;" />
+<figure style="margin:2rem 0 1rem;display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+<img src="/images/the-one-true-gift-grinch-party-gift.jpg" alt="A guest in a Grinch T-shirt smiles and holds up a Happy Holidays gift box in the kitchen at the Grinch party." loading="lazy" width="720" height="960" style="display:block;width:100%;height:auto;margin:0;border-radius:14px;" />
+<img src="/images/the-one-true-gift-grinch-party-hug.jpg" alt="Two friends hug in the kitchen, one in a Santa hat and black coat, the other in Grinch pajamas." loading="lazy" width="720" height="960" style="display:block;width:100%;height:auto;margin:0;border-radius:14px;" />
+<img src="/images/the-one-true-gift-grinch-party-buffet.jpg" alt="A woman in Grinch pajamas and a man in an apron stand by the buffet set up in the kitchen." loading="lazy" width="720" height="960" style="display:block;width:100%;height:auto;margin:0;border-radius:14px;" />
+<img src="/images/the-one-true-gift-grinch-staircase.jpg" alt="The Grinch in a Santa suit at the top of a staircase wrapped in garland and red bows." loading="lazy" width="720" height="960" style="display:block;width:100%;height:auto;margin:0;border-radius:14px;" />
+</figure>
+
+<figure style="margin:0 0 2rem;">
+<img src="/images/the-one-true-gift-tree.jpg" alt="A Christmas tree decorated in red and gold ribbon, poinsettias and white bells, standing by a window." loading="lazy" width="800" height="970" style="display:block;width:100%;max-width:470px;height:auto;margin:0 auto;border-radius:14px;" />
 </figure>
 
 ## Love Doesn't Just Come in Gifts
