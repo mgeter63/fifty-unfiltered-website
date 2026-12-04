@@ -2,7 +2,7 @@
 title: "The One True Gift"
 seoTitle: "The One True Gift | Fifty and Unfiltered"
 slug: "the-one-true-gift"
-date: 2026-12-01
+date: 2026-12-13
 category: "Family"
 excerpt: "My mom's last Christmas taught me that love doesn't always come wrapped. The table after dinner, a mall food court, and why I became the happy Grinch."
 metaDescription: "My mom's last Christmas taught me that love doesn't always come in a box. A story of family, faith, loss, and why I celebrate as the happy Grinch."
