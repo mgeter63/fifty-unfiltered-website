@@ -34,15 +34,7 @@ Then came the Christmas that changed everything. My mom had beaten ovarian cance
 
 ## Christmas Morning on the Sofa
 
-We wrapped our gifts and put them under the tree ourselves.
-
-Christmas morning, nobody was up at 4 or 5. It was more like 7 or 8, because my mom was so tired. There weren't six or seven gifts each. There were maybe two, and we already knew what they were. Nobody got the joy of ripping the paper off.
-
-My mom slept on the sofa.
-
-That's when we realized how special and how dear she was. It wasn't the gift. It was watching her sit there on that sofa and fall asleep, because she didn't have the energy for us.
-
-She passed that January, not long after Christmas.
+On Christmas morning, nobody was up at four or five. I wasn't running through the house screaming, wake up, wake up, wake up. It was complete silence. We didn't start our Christmas until seven or eight, because Mom was so tired. We opened the gifts we had wrapped ourselves. There were only two each, because she was worn down from the cancer treatments. What I missed most was her voice. Every other Christmas, she talked while we opened our gifts and told us how things were when she was growing up. That morning she didn't have the strength. She sat on the sofa and fell asleep, and the stories and traditions she always passed down didn't get passed down that year. Watching her there, we realized how special and how dear she was. It was never about the gift. It was her. She passed that January, not long after Christmas.
 
 ## How I Do Christmas Now
 
