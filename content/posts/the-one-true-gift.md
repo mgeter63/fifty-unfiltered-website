@@ -2,14 +2,14 @@
 title: "The One True Gift"
 seoTitle: "The One True Gift | Fifty and Unfiltered"
 slug: "the-one-true-gift"
-date: 2026-12-13
+date: 2026-12-14
 category: "Family"
 excerpt: "My mom's last Christmas taught me that love doesn't always come wrapped. The table after dinner, a mall food court, and why I became the happy Grinch."
 metaDescription: "My mom's last Christmas taught me that love doesn't always come in a box. A story of family, faith, loss, and why I celebrate as the happy Grinch."
 readTime: "5 min read"
 coverImage: "/images/the-one-true-gift-cover.jpg"
 coverAlt: "Mary in red Christmas pajamas and red glasses, laughing as she holds up a wrapped gift in front of her Christmas tree."
-draft: true
+draft: false
 ---
 
 Christmas in our house started with Christ. We went to sunrise service on Christmas Day, and if we didn't make it to church, we still gave praise before anything else. That came first. Everything else came after.
