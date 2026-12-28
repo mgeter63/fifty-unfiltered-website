@@ -7,7 +7,7 @@ category: "Identity"
 excerpt: "Timer test."
 metaDescription: "Timer test."
 readTime: "1 min read"
-draft: true
+draft: false
 ---
 
 Timer test.
