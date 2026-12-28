@@ -2,6 +2,7 @@ name: Release scheduled posts
 
 # Turns on hidden posts whose publishAt time has passed (see scripts/release-due-posts.mjs).
 # It checks several times each morning in case GitHub starts a run late or skips one.
+# release-posts-wait.yml is the one started by hand. It does not depend on this clock.
 # Times are UTC. 16:00 UTC is 10:00 AM Central in winter and 11:00 AM in summer.
 on:
   schedule:
