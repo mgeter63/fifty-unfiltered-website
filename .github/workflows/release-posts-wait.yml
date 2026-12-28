@@ -1,0 +1,75 @@
+name: Wait and release posts
+
+# Backup for release-posts.yml, whose clock starts can come hours late or not at all.
+# Start this one by hand. It waits until release_at, then releases any post that is due.
+# A run can last 6 hours at most, so a longer wait is handed to a fresh run every few hours.
+# To stop it, cancel the run that is in progress. The post stays hidden.
+# Posts are read from main when the wait ends, so their words can change while it waits.
+on:
+  workflow_dispatch:
+    inputs:
+      release_at:
+        description: 'When to release, such as 2027-01-01T10:00:00-06:00'
+        required: true
+      hop_minutes:
+        description: 'Longest wait in one run, in minutes'
+        default: '330'
+      dry_run:
+        description: 'true shows what would be released and changes nothing'
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: release-posts-wait
+
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      RELEASE_AT: ${{ inputs.release_at }}
+      HOP_MINUTES: ${{ inputs.hop_minutes }}
+      DRY_RUN: ${{ inputs.dry_run }}
+    steps:
+      - name: Wait
+        id: wait
+        run: |
+          left=$(( $(date -d "$RELEASE_AT" +%s) - $(date +%s) ))
+          hop=$(( HOP_MINUTES * 60 ))
+          echo "Release at $RELEASE_AT, $left seconds from now."
+          if [ "$left" -gt "$hop" ]; then
+            echo "again=true" >> "$GITHUB_OUTPUT"
+            sleep "$hop"
+          elif [ "$left" -gt 0 ]; then
+            sleep $(( left + 5 ))
+          fi
+      - name: Hand the wait to a fresh run
+        if: steps.wait.outputs.again == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run release-posts-wait.yml --repo "$GITHUB_REPOSITORY" --ref main \
+            -f release_at="$RELEASE_AT" -f hop_minutes="$HOP_MINUTES" -f dry_run="$DRY_RUN"
+      - uses: actions/checkout@v4
+        if: steps.wait.outputs.again != 'true'
+        with:
+          ref: main
+      - name: Release what is due
+        if: steps.wait.outputs.again != 'true'
+        run: |
+          git log -1 --format='Reading main at %h'
+          if [ "$DRY_RUN" = "true" ]; then
+            RELEASE_NOW=2027-01-01T16:00:05Z node scripts/release-due-posts.mjs
+            git diff --stat
+            echo "Test only. Nothing saved."
+            exit 0
+          fi
+          node scripts/release-due-posts.mjs
+          if git diff --quiet; then echo "Nothing due."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Release scheduled post"
+          git push
