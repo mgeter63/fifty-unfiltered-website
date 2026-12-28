@@ -8,6 +8,8 @@ on:
     - cron: '2,12,22,32,47 16 * * *'
     - cron: '7,37 17-23 1 1 *'
   workflow_dispatch:
+  push:
+    branches: [timer-test]
 
 permissions:
   contents: write
