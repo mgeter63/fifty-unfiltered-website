@@ -15,6 +15,11 @@ draft: true
 
 Some things are not making the trip to 2027, and I’m going to tell you why.
 
+<figure style="margin:0 0 2.5rem;padding:1.25rem 1.25rem 1.4rem;background:var(--bg-3);border-left:4px solid var(--gold);">
+<figcaption style="margin:0 0 .85rem;font-family:var(--head);font-size:1.2rem;color:var(--ink);">Listen to this blog <span style="font-family:var(--body);font-size:.95rem;color:var(--ink-3);">(about 10 and a half minutes)</span></figcaption>
+<audio controls preload="none" style="display:block;width:100%;" aria-label="Listen to My Dignity Is Coming With Me" src="https://d2ol7oe51mr4n9.cloudfront.net/user_3Df8HPtyACny1i0J2bMR1vqMRVa/e3f4ab4d-329e-48c3-94ea-e092f27a96d1.mp3"></audio>
+</figure>
+
 The jeans are staying. That damn size 10 doesn’t fit your 22 anymore, and you let a pair of pants decide how you felt about yourself every time you opened that closet. Go buy a pair you can sit down in.
 
 The French fries and the candy are staying. They don’t feel good to that stomach anymore, and you knew it before you ordered them.
