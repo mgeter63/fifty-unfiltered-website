@@ -10,7 +10,7 @@ metaDescription: "That size 10 doesn’t fit your 22 anymore, so leave the jeans
 readTime: "9 min read"
 coverImage: "/images/my-dignity-is-coming-with-me-cover.jpg"
 coverAlt: "Mary Geter smiling with her chin in her hand, in big black glasses and a coral zip-up sweater, sitting in a booth by a brick wall."
-draft: true
+draft: false
 ---
 
 Some things are not making the trip to 2027, and I’m going to tell you why.
